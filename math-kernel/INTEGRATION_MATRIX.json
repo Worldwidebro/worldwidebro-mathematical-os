@@ -1,0 +1,46 @@
+{
+  "status": "proposed_not_connected",
+  "consumers": [
+    {
+      "name": "IZA OS ORB",
+      "interface": "MCP",
+      "operations": [
+        "graph_path",
+        "cosine",
+        "polynomial_roots"
+      ]
+    },
+    {
+      "name": "Company Brain",
+      "interface": "SDK",
+      "operations": [
+        "cosine",
+        "graph_path"
+      ]
+    },
+    {
+      "name": "Worldwidebro VEX",
+      "interface": "API",
+      "operations": [
+        "optimize",
+        "evaluate"
+      ]
+    },
+    {
+      "name": "Courier and Dispatch",
+      "interface": "SDK",
+      "operations": [
+        "graph_path",
+        "optimize"
+      ]
+    },
+    {
+      "name": "Staffing",
+      "interface": "SDK",
+      "operations": [
+        "optimize"
+      ]
+    }
+  ],
+  "security": "No credentials committed; existing repository secret audit remains open"
+}
