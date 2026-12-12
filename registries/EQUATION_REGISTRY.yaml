@@ -1,0 +1,1356 @@
+{
+  "schema_version": 1,
+  "description": "JSON-compatible YAML; provisional mathematical catalog, not executable inventory",
+  "entries": [
+    {
+      "id": "MATH-001",
+      "name": "Riemann Zeta Function",
+      "wiki_link": "[[Riemann Zeta Function]]",
+      "anatomy": "spine",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-002",
+      "name": "Lorenz Attractor",
+      "wiki_link": "[[Lorenz Attractor]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-003",
+      "name": "Mandelbrot Set",
+      "wiki_link": "[[Mandelbrot Set]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-004",
+      "name": "Schrödinger Equation",
+      "wiki_link": "[[Schrödinger Equation]]",
+      "anatomy": "eyes",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-005",
+      "name": "Einstein Field Equations",
+      "wiki_link": "[[Einstein Field Equations]]",
+      "anatomy": "skin",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-006",
+      "name": "Wave Equation",
+      "wiki_link": "[[Wave Equation]]",
+      "anatomy": "voice",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-007",
+      "name": "Calabi–Yau Manifold",
+      "wiki_link": "[[Calabi–Yau Manifold]]",
+      "anatomy": "soul",
+      "kind": "geometric_structure",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-008",
+      "name": "Euler's Identity",
+      "wiki_link": "[[Euler's Identity]]",
+      "anatomy": "spine",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-009",
+      "name": "Euler Product Formula",
+      "wiki_link": "[[Euler Product Formula]]",
+      "anatomy": "spine",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-010",
+      "name": "Fundamental Theorem of Arithmetic",
+      "wiki_link": "[[Fundamental Theorem of Arithmetic]]",
+      "anatomy": "spine",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-011",
+      "name": "Fibonacci Recurrence",
+      "wiki_link": "[[Fibonacci Recurrence]]",
+      "anatomy": "spine",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-012",
+      "name": "Golden Ratio",
+      "wiki_link": "[[Golden Ratio]]",
+      "anatomy": "spine",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-013",
+      "name": "Graph Adjacency Matrix",
+      "wiki_link": "[[Graph Adjacency Matrix]]",
+      "anatomy": "spine",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-014",
+      "name": "Graph Laplacian",
+      "wiki_link": "[[Graph Laplacian]]",
+      "anatomy": "spine",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-015",
+      "name": "PageRank Equation",
+      "wiki_link": "[[PageRank Equation]]",
+      "anatomy": "spine",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-016",
+      "name": "Dijkstra's Algorithm",
+      "wiki_link": "[[Dijkstra's Algorithm]]",
+      "anatomy": "spine",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-017",
+      "name": "Floyd–Warshall Algorithm",
+      "wiki_link": "[[Floyd–Warshall Algorithm]]",
+      "anatomy": "spine",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-018",
+      "name": "Maximum Flow Minimum Cut Theorem",
+      "wiki_link": "[[Maximum Flow Minimum Cut Theorem]]",
+      "anatomy": "spine",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-019",
+      "name": "Kirchhoff's Laws",
+      "wiki_link": "[[Kirchhoff's Laws]]",
+      "anatomy": "spine",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-020",
+      "name": "Spectral Graph Theory",
+      "wiki_link": "[[Spectral Graph Theory]]",
+      "anatomy": "spine",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-021",
+      "name": "Betweenness Centrality",
+      "wiki_link": "[[Betweenness Centrality]]",
+      "anatomy": "spine",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-022",
+      "name": "Eigenvector Centrality",
+      "wiki_link": "[[Eigenvector Centrality]]",
+      "anatomy": "spine",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-023",
+      "name": "Matrix Factorization",
+      "wiki_link": "[[Matrix Factorization]]",
+      "anatomy": "spine",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-024",
+      "name": "Singular Value Decomposition",
+      "wiki_link": "[[Singular Value Decomposition]]",
+      "anatomy": "spine",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-025",
+      "name": "Tensor Decomposition",
+      "wiki_link": "[[Tensor Decomposition]]",
+      "anatomy": "spine",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-026",
+      "name": "Topological Sorting",
+      "wiki_link": "[[Topological Sorting]]",
+      "anatomy": "spine",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-027",
+      "name": "Category Theory Composition",
+      "wiki_link": "[[Category Theory Composition]]",
+      "anatomy": "spine",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-028",
+      "name": "Logistic Growth Equation",
+      "wiki_link": "[[Logistic Growth Equation]]",
+      "anatomy": "heart",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-029",
+      "name": "Logistic Map",
+      "wiki_link": "[[Logistic Map]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-030",
+      "name": "Lotka–Volterra Equations",
+      "wiki_link": "[[Lotka–Volterra Equations]]",
+      "anatomy": "heart",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-031",
+      "name": "Van der Pol Oscillator",
+      "wiki_link": "[[Van der Pol Oscillator]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-032",
+      "name": "Duffing Equation",
+      "wiki_link": "[[Duffing Equation]]",
+      "anatomy": "heart",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-033",
+      "name": "Kuramoto Model",
+      "wiki_link": "[[Kuramoto Model]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-034",
+      "name": "Lyapunov Exponents",
+      "wiki_link": "[[Lyapunov Exponents]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-035",
+      "name": "Lyapunov Stability Theory",
+      "wiki_link": "[[Lyapunov Stability Theory]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-036",
+      "name": "PID Control Equation",
+      "wiki_link": "[[PID Control Equation]]",
+      "anatomy": "heart",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-037",
+      "name": "State-Space Equations",
+      "wiki_link": "[[State-Space Equations]]",
+      "anatomy": "heart",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-038",
+      "name": "Linear Quadratic Regulator",
+      "wiki_link": "[[Linear Quadratic Regulator]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-039",
+      "name": "Model Predictive Control",
+      "wiki_link": "[[Model Predictive Control]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-040",
+      "name": "Hamiltonian Mechanics",
+      "wiki_link": "[[Hamiltonian Mechanics]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-041",
+      "name": "Lagrangian Mechanics",
+      "wiki_link": "[[Lagrangian Mechanics]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-042",
+      "name": "Navier–Stokes Equations",
+      "wiki_link": "[[Navier–Stokes Equations]]",
+      "anatomy": "heart",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-043",
+      "name": "Continuity Equation",
+      "wiki_link": "[[Continuity Equation]]",
+      "anatomy": "heart",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-044",
+      "name": "Little's Law",
+      "wiki_link": "[[Little's Law]]",
+      "anatomy": "heart",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-045",
+      "name": "Queuing Theory",
+      "wiki_link": "[[Queuing Theory]]",
+      "anatomy": "heart",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-046",
+      "name": "Compound Growth Equation",
+      "wiki_link": "[[Compound Growth Equation]]",
+      "anatomy": "heart",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-047",
+      "name": "Pontryagin's Maximum Principle",
+      "wiki_link": "[[Pontryagin's Maximum Principle]]",
+      "anatomy": "heart",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-048",
+      "name": "Julia Set",
+      "wiki_link": "[[Julia Set]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-049",
+      "name": "Fractal Dimension",
+      "wiki_link": "[[Fractal Dimension]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-050",
+      "name": "Kolmogorov Complexity",
+      "wiki_link": "[[Kolmogorov Complexity]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-051",
+      "name": "Shannon Entropy",
+      "wiki_link": "[[Shannon Entropy]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-052",
+      "name": "Mutual Information",
+      "wiki_link": "[[Mutual Information]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-053",
+      "name": "Kullback–Leibler Divergence",
+      "wiki_link": "[[Kullback–Leibler Divergence]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-054",
+      "name": "Cross-Entropy Loss",
+      "wiki_link": "[[Cross-Entropy Loss]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-055",
+      "name": "Gradient Descent",
+      "wiki_link": "[[Gradient Descent]]",
+      "anatomy": "brain",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-056",
+      "name": "Stochastic Gradient Descent",
+      "wiki_link": "[[Stochastic Gradient Descent]]",
+      "anatomy": "brain",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-057",
+      "name": "Adam Optimizer",
+      "wiki_link": "[[Adam Optimizer]]",
+      "anatomy": "brain",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-058",
+      "name": "Backpropagation",
+      "wiki_link": "[[Backpropagation]]",
+      "anatomy": "brain",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-059",
+      "name": "Softmax Function",
+      "wiki_link": "[[Softmax Function]]",
+      "anatomy": "brain",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-060",
+      "name": "Sigmoid Function",
+      "wiki_link": "[[Sigmoid Function]]",
+      "anatomy": "brain",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-061",
+      "name": "ReLU Function",
+      "wiki_link": "[[ReLU Function]]",
+      "anatomy": "brain",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-062",
+      "name": "Transformer Attention Equation",
+      "wiki_link": "[[Transformer Attention Equation]]",
+      "anatomy": "brain",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-063",
+      "name": "Cosine Similarity",
+      "wiki_link": "[[Cosine Similarity]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-064",
+      "name": "Bellman Equation",
+      "wiki_link": "[[Bellman Equation]]",
+      "anatomy": "brain",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-065",
+      "name": "Q-Learning Equation",
+      "wiki_link": "[[Q-Learning Equation]]",
+      "anatomy": "brain",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-066",
+      "name": "Markov Decision Process",
+      "wiki_link": "[[Markov Decision Process]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-067",
+      "name": "Monte Carlo Tree Search",
+      "wiki_link": "[[Monte Carlo Tree Search]]",
+      "anatomy": "brain",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-068",
+      "name": "Hebbian Learning Rule",
+      "wiki_link": "[[Hebbian Learning Rule]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-069",
+      "name": "Hopfield Network Energy Function",
+      "wiki_link": "[[Hopfield Network Energy Function]]",
+      "anatomy": "brain",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-070",
+      "name": "Free Energy Principle",
+      "wiki_link": "[[Free Energy Principle]]",
+      "anatomy": "brain",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-071",
+      "name": "Variational Inference",
+      "wiki_link": "[[Variational Inference]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-072",
+      "name": "Universal Approximation Theorem",
+      "wiki_link": "[[Universal Approximation Theorem]]",
+      "anatomy": "brain",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-073",
+      "name": "Principal Component Analysis",
+      "wiki_link": "[[Principal Component Analysis]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-074",
+      "name": "Contrastive Learning Loss",
+      "wiki_link": "[[Contrastive Learning Loss]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-075",
+      "name": "Policy Gradient Theorem",
+      "wiki_link": "[[Policy Gradient Theorem]]",
+      "anatomy": "brain",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-076",
+      "name": "Temporal Difference Learning",
+      "wiki_link": "[[Temporal Difference Learning]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-077",
+      "name": "Rate–Distortion Theory",
+      "wiki_link": "[[Rate–Distortion Theory]]",
+      "anatomy": "brain",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-078",
+      "name": "Born Rule",
+      "wiki_link": "[[Born Rule]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-079",
+      "name": "Bayes' Theorem",
+      "wiki_link": "[[Bayes' Theorem]]",
+      "anatomy": "eyes",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-080",
+      "name": "Law of Total Probability",
+      "wiki_link": "[[Law of Total Probability]]",
+      "anatomy": "eyes",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-081",
+      "name": "Gaussian Distribution",
+      "wiki_link": "[[Gaussian Distribution]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-082",
+      "name": "Poisson Distribution",
+      "wiki_link": "[[Poisson Distribution]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-083",
+      "name": "Binomial Distribution",
+      "wiki_link": "[[Binomial Distribution]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-084",
+      "name": "Maximum Likelihood Estimation",
+      "wiki_link": "[[Maximum Likelihood Estimation]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-085",
+      "name": "Maximum A Posteriori Estimation",
+      "wiki_link": "[[Maximum A Posteriori Estimation]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-086",
+      "name": "Kalman Filter",
+      "wiki_link": "[[Kalman Filter]]",
+      "anatomy": "eyes",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-087",
+      "name": "Extended Kalman Filter",
+      "wiki_link": "[[Extended Kalman Filter]]",
+      "anatomy": "eyes",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-088",
+      "name": "Particle Filter",
+      "wiki_link": "[[Particle Filter]]",
+      "anatomy": "eyes",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-089",
+      "name": "Hidden Markov Model",
+      "wiki_link": "[[Hidden Markov Model]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-090",
+      "name": "Fokker–Planck Equation",
+      "wiki_link": "[[Fokker–Planck Equation]]",
+      "anatomy": "eyes",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-091",
+      "name": "Langevin Equation",
+      "wiki_link": "[[Langevin Equation]]",
+      "anatomy": "eyes",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-092",
+      "name": "Itô's Lemma",
+      "wiki_link": "[[Itô's Lemma]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-093",
+      "name": "Wiener Process",
+      "wiki_link": "[[Wiener Process]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-094",
+      "name": "Convolution Equation",
+      "wiki_link": "[[Convolution Equation]]",
+      "anatomy": "eyes",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-095",
+      "name": "Gaussian Process Regression",
+      "wiki_link": "[[Gaussian Process Regression]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-096",
+      "name": "Pearson Correlation",
+      "wiki_link": "[[Pearson Correlation]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-097",
+      "name": "Mahalanobis Distance",
+      "wiki_link": "[[Mahalanobis Distance]]",
+      "anatomy": "eyes",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-098",
+      "name": "Riemann Curvature Tensor",
+      "wiki_link": "[[Riemann Curvature Tensor]]",
+      "anatomy": "skin",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-099",
+      "name": "Ricci Tensor",
+      "wiki_link": "[[Ricci Tensor]]",
+      "anatomy": "skin",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-100",
+      "name": "Geodesic Equation",
+      "wiki_link": "[[Geodesic Equation]]",
+      "anatomy": "skin",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-101",
+      "name": "Ricci Flow",
+      "wiki_link": "[[Ricci Flow]]",
+      "anatomy": "skin",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-102",
+      "name": "Laplace Equation",
+      "wiki_link": "[[Laplace Equation]]",
+      "anatomy": "skin",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-103",
+      "name": "Poisson Equation",
+      "wiki_link": "[[Poisson Equation]]",
+      "anatomy": "skin",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-104",
+      "name": "Gauss's Divergence Theorem",
+      "wiki_link": "[[Gauss's Divergence Theorem]]",
+      "anatomy": "skin",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-105",
+      "name": "Stokes' Theorem",
+      "wiki_link": "[[Stokes' Theorem]]",
+      "anatomy": "skin",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-106",
+      "name": "Hamilton–Jacobi Equation",
+      "wiki_link": "[[Hamilton–Jacobi Equation]]",
+      "anatomy": "skin",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-107",
+      "name": "Eikonal Equation",
+      "wiki_link": "[[Eikonal Equation]]",
+      "anatomy": "skin",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-108",
+      "name": "Modular Arithmetic",
+      "wiki_link": "[[Modular Arithmetic]]",
+      "anatomy": "skin",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-109",
+      "name": "RSA Mathematical Formulation",
+      "wiki_link": "[[RSA Mathematical Formulation]]",
+      "anatomy": "skin",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-110",
+      "name": "Elliptic Curve Equation",
+      "wiki_link": "[[Elliptic Curve Equation]]",
+      "anatomy": "skin",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-111",
+      "name": "Diffie–Hellman Key Exchange",
+      "wiki_link": "[[Diffie–Hellman Key Exchange]]",
+      "anatomy": "skin",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-112",
+      "name": "Merkle Tree Hash Construction",
+      "wiki_link": "[[Merkle Tree Hash Construction]]",
+      "anatomy": "skin",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-113",
+      "name": "Fourier Transform",
+      "wiki_link": "[[Fourier Transform]]",
+      "anatomy": "voice",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-114",
+      "name": "Inverse Fourier Transform",
+      "wiki_link": "[[Inverse Fourier Transform]]",
+      "anatomy": "voice",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-115",
+      "name": "Discrete Fourier Transform",
+      "wiki_link": "[[Discrete Fourier Transform]]",
+      "anatomy": "voice",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-116",
+      "name": "Fast Fourier Transform",
+      "wiki_link": "[[Fast Fourier Transform]]",
+      "anatomy": "voice",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-117",
+      "name": "Laplace Transform",
+      "wiki_link": "[[Laplace Transform]]",
+      "anatomy": "voice",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-118",
+      "name": "Z-Transform",
+      "wiki_link": "[[Z-Transform]]",
+      "anatomy": "voice",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-119",
+      "name": "Wavelet Transform",
+      "wiki_link": "[[Wavelet Transform]]",
+      "anatomy": "voice",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-120",
+      "name": "Maxwell's Equations",
+      "wiki_link": "[[Maxwell's Equations]]",
+      "anatomy": "voice",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-121",
+      "name": "Helmholtz Equation",
+      "wiki_link": "[[Helmholtz Equation]]",
+      "anatomy": "voice",
+      "kind": "equation",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-122",
+      "name": "Nyquist–Shannon Sampling Theorem",
+      "wiki_link": "[[Nyquist–Shannon Sampling Theorem]]",
+      "anatomy": "voice",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-123",
+      "name": "Shannon–Hartley Theorem",
+      "wiki_link": "[[Shannon–Hartley Theorem]]",
+      "anatomy": "voice",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-124",
+      "name": "Signal-to-Noise Ratio",
+      "wiki_link": "[[Signal-to-Noise Ratio]]",
+      "anatomy": "voice",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-125",
+      "name": "Autocorrelation Function",
+      "wiki_link": "[[Autocorrelation Function]]",
+      "anatomy": "voice",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-126",
+      "name": "Cross-Correlation Function",
+      "wiki_link": "[[Cross-Correlation Function]]",
+      "anatomy": "voice",
+      "kind": "function_or_transform",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-127",
+      "name": "Mel Frequency Cepstral Coefficients",
+      "wiki_link": "[[Mel Frequency Cepstral Coefficients]]",
+      "anatomy": "voice",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-128",
+      "name": "Connectionist Temporal Classification",
+      "wiki_link": "[[Connectionist Temporal Classification]]",
+      "anatomy": "voice",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-129",
+      "name": "Hamming Distance",
+      "wiki_link": "[[Hamming Distance]]",
+      "anatomy": "voice",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-130",
+      "name": "Reed–Solomon Error Correction",
+      "wiki_link": "[[Reed–Solomon Error Correction]]",
+      "anatomy": "voice",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-131",
+      "name": "Huffman Coding",
+      "wiki_link": "[[Huffman Coding]]",
+      "anatomy": "voice",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-132",
+      "name": "Kraft–McMillan Inequality",
+      "wiki_link": "[[Kraft–McMillan Inequality]]",
+      "anatomy": "voice",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-133",
+      "name": "Noether's Theorem",
+      "wiki_link": "[[Noether's Theorem]]",
+      "anatomy": "soul",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-134",
+      "name": "Euler Characteristic",
+      "wiki_link": "[[Euler Characteristic]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-135",
+      "name": "Gauss–Bonnet Theorem",
+      "wiki_link": "[[Gauss–Bonnet Theorem]]",
+      "anatomy": "soul",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-136",
+      "name": "Chern Classes",
+      "wiki_link": "[[Chern Classes]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-137",
+      "name": "Hodge Decomposition",
+      "wiki_link": "[[Hodge Decomposition]]",
+      "anatomy": "soul",
+      "kind": "algorithm_or_method",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-138",
+      "name": "Yau's Theorem",
+      "wiki_link": "[[Yau's Theorem]]",
+      "anatomy": "soul",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-139",
+      "name": "Gödel's Incompleteness Theorems",
+      "wiki_link": "[[Gödel's Incompleteness Theorems]]",
+      "anatomy": "soul",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-140",
+      "name": "Boolean Algebra",
+      "wiki_link": "[[Boolean Algebra]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-141",
+      "name": "De Morgan's Laws",
+      "wiki_link": "[[De Morgan's Laws]]",
+      "anatomy": "soul",
+      "kind": "theorem_or_principle",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-142",
+      "name": "First-Order Logic",
+      "wiki_link": "[[First-Order Logic]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-143",
+      "name": "Temporal Logic",
+      "wiki_link": "[[Temporal Logic]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-144",
+      "name": "Hoare Logic",
+      "wiki_link": "[[Hoare Logic]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-145",
+      "name": "Constraint Satisfaction",
+      "wiki_link": "[[Constraint Satisfaction]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-146",
+      "name": "Lagrange Multipliers",
+      "wiki_link": "[[Lagrange Multipliers]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-147",
+      "name": "Karush–Kuhn–Tucker Conditions",
+      "wiki_link": "[[Karush–Kuhn–Tucker Conditions]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-148",
+      "name": "Pareto Optimality",
+      "wiki_link": "[[Pareto Optimality]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-149",
+      "name": "Nash Equilibrium",
+      "wiki_link": "[[Nash Equilibrium]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    },
+    {
+      "id": "MATH-150",
+      "name": "Expected Utility Theory",
+      "wiki_link": "[[Expected Utility Theory]]",
+      "anatomy": "soul",
+      "kind": "model_or_concept",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11"
+    }
+  ]
+}
