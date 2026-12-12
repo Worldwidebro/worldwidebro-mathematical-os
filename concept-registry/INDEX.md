@@ -1,0 +1,543 @@
+# Concept index
+
+- CHAT-CONCEPT-0160 [[Abductive reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0231 [[Accountability]] — relational
+- CHAT-CONCEPT-0458 [[Acetylcholine]] — biological
+- CHAT-CONCEPT-0323 [[Active Inference]] — neural_model
+- CHAT-CONCEPT-0201 [[Active Listening]] — relational, assessment
+- MATH-057 [[Adam Optimizer]] — mathematics
+- CHAT-CONCEPT-0402 [[Adaptability]] — assessment
+- CHAT-CONCEPT-0196 [[Adaptive planning]] — cognitive_capability
+- CHAT-CONCEPT-0203 [[Affiliation]] — relational
+- CHAT-CONCEPT-0335 [[Agent]] — entity_type
+- CHAT-CONCEPT-0261 [[Agent Runtime]] — system
+- CHAT-CONCEPT-0334 [[Algorithm]] — entity_type
+- CHAT-CONCEPT-0180 [[Algorithm discovery]] — cognitive_capability
+- CHAT-CONCEPT-0385 [[ALIAS_OF]] — relationship_type
+- CHAT-CONCEPT-0537 [[AllenSDK]] — technology
+- CHAT-CONCEPT-0161 [[Analogical reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0418 [[Anatomical Navigation]] — navigation
+- CHAT-CONCEPT-0367 [[Anatomy]] — entity_type
+- CHAT-CONCEPT-0186 [[Anomaly detection]] — cognitive_capability
+- CHAT-CONCEPT-0421 [[API-first]] — headless_principle
+- CHAT-CONCEPT-0395 [[APPLIES_TO]] — relationship_type
+- CHAT-CONCEPT-0202 [[Appreciation]] — relational
+- CHAT-CONCEPT-0294 [[Approval Engine]] — system
+- CHAT-CONCEPT-0401 [[AQ — Adversity Recovery]] — assessment
+- CHAT-CONCEPT-0449 [[Astrocyte]] — biological
+- CHAT-CONCEPT-0233 [[Authority]] — relational
+- MATH-125 [[Autocorrelation Function]] — mathematics
+- CHAT-CONCEPT-0179 [[Automated theorem proving]] — cognitive_capability
+- CHAT-CONCEPT-0204 [[Autonomy]] — relational
+- CHAT-CONCEPT-0447 [[Axon]] — biological
+- MATH-058 [[Backpropagation]] — mathematics, neural_model
+- CHAT-CONCEPT-0252 [[BATNA]] — relational
+- MATH-079 [[Bayes' Theorem]] — mathematics, neural_model
+- CHAT-CONCEPT-0311 [[BCM]] — neural_model
+- MATH-064 [[Bellman Equation]] — mathematics, neural_model
+- CHAT-CONCEPT-0378 [[BELONGS_TO]] — relationship_type
+- MATH-021 [[Betweenness Centrality]] — mathematics
+- MATH-083 [[Binomial Distribution]] — mathematics
+- CHAT-CONCEPT-0364 [[Blocker]] — entity_type
+- CHAT-CONCEPT-0379 [[BLOCKS]] — relationship_type
+- CHAT-CONCEPT-0462 [[Blood–Brain Barrier]] — biological
+- CHAT-CONCEPT-0357 [[Book]] — entity_type
+- MATH-140 [[Boolean Algebra]] — mathematics
+- MATH-078 [[Born Rule]] — mathematics
+- CHAT-CONCEPT-0236 [[Boundaries]] — relational
+- CHAT-CONCEPT-0529 [[Brian2]] — technology
+- CHAT-CONCEPT-0305 [[Cable Equation]] — neural_model
+- MATH-007 [[Calabi–Yau Manifold]] — mathematics
+- CHAT-CONCEPT-0359 [[Capability]] — entity_type
+- MATH-027 [[Category Theory Composition]] — mathematics
+- CHAT-CONCEPT-0157 [[Causal reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0476 [[Chat-to-Agent]] — transformation
+- CHAT-CONCEPT-0478 [[Chat-to-Algorithm]] — transformation
+- CHAT-CONCEPT-0491 [[Chat-to-Architecture]] — transformation
+- CHAT-CONCEPT-0486 [[Chat-to-Automation]] — transformation
+- CHAT-CONCEPT-0492 [[Chat-to-Benchmark]] — transformation
+- CHAT-CONCEPT-0495 [[Chat-to-Business-Capability]] — transformation
+- CHAT-CONCEPT-0484 [[Chat-to-Code]] — transformation
+- CHAT-CONCEPT-0498 [[Chat-to-Collective-Intelligence]] — transformation
+- CHAT-CONCEPT-0494 [[Chat-to-Control-Point]] — transformation
+- CHAT-CONCEPT-0488 [[Chat-to-Decision]] — transformation
+- CHAT-CONCEPT-0479 [[Chat-to-Equation]] — transformation
+- CHAT-CONCEPT-0481 [[Chat-to-Experiment]] — transformation
+- CHAT-CONCEPT-0497 [[Chat-to-Institutional-Memory]] — transformation
+- CHAT-CONCEPT-0469 [[Chat-to-Knowledge]] — transformation
+- CHAT-CONCEPT-0473 [[Chat-to-Knowledge-Graph]] — transformation
+- CHAT-CONCEPT-0477 [[Chat-to-MCP]] — transformation
+- CHAT-CONCEPT-0470 [[Chat-to-Ontology]] — transformation
+- CHAT-CONCEPT-0496 [[Chat-to-Opportunity]] — transformation
+- CHAT-CONCEPT-0472 [[Chat-to-Registry]] — transformation
+- CHAT-CONCEPT-0483 [[Chat-to-Repository]] — transformation
+- CHAT-CONCEPT-0490 [[Chat-to-Requirement]] — transformation
+- CHAT-CONCEPT-0480 [[Chat-to-Research]] — transformation
+- CHAT-CONCEPT-0482 [[Chat-to-Simulation]] — transformation
+- CHAT-CONCEPT-0475 [[Chat-to-Skill]] — transformation
+- CHAT-CONCEPT-0487 [[Chat-to-SOP]] — transformation
+- CHAT-CONCEPT-0489 [[Chat-to-Strategy]] — transformation
+- CHAT-CONCEPT-0471 [[Chat-to-Taxonomy]] — transformation
+- CHAT-CONCEPT-0493 [[Chat-to-Test]] — transformation
+- CHAT-CONCEPT-0474 [[Chat-to-Wiki]] — transformation
+- CHAT-CONCEPT-0485 [[Chat-to-Workflow]] — transformation
+- MATH-136 [[Chern Classes]] — mathematics
+- CHAT-CONCEPT-0224 [[Clarifying Questions]] — relational
+- CHAT-CONCEPT-0427 [[Clean Separation]] — headless_principle
+- CHAT-CONCEPT-0423 [[CLI-first]] — headless_principle
+- CHAT-CONCEPT-0260 [[Cognitive Kernel]] — system
+- CHAT-CONCEPT-0467 [[Coherence]] — oscillation
+- CHAT-CONCEPT-0241 [[Collaboration]] — relational
+- CHAT-CONCEPT-0198 [[Collective intelligence]] — cognitive_capability, relational, assessment
+- CHAT-CONCEPT-0299 [[Collective Intelligence Engine]] — system
+- CHAT-CONCEPT-0238 [[Commitments]] — relational
+- CHAT-CONCEPT-0390 [[COMMUNICATES_WITH]] — relationship_type
+- CHAT-CONCEPT-0284 [[Communication Engine]] — system
+- CHAT-CONCEPT-0244 [[Complementarity]] — relational
+- CHAT-CONCEPT-0443 [[Composability]] — headless_principle
+- MATH-046 [[Compound Growth Equation]] — mathematics
+- CHAT-CONCEPT-0200 [[Compounding intelligence]] — cognitive_capability, assessment
+- CHAT-CONCEPT-0330 [[Concept]] — entity_type
+- CHAT-CONCEPT-0174 [[Confidence calibration]] — cognitive_capability
+- CHAT-CONCEPT-0439 [[Configuration as Code]] — headless_principle
+- CHAT-CONCEPT-0249 [[Conflict Resolution]] — relational
+- MATH-128 [[Connectionist Temporal Classification]] — mathematics
+- CHAT-CONCEPT-0235 [[Consent]] — relational
+- CHAT-CONCEPT-0169 [[Constraint reasoning]] — cognitive_capability
+- MATH-145 [[Constraint Satisfaction]] — mathematics
+- CHAT-CONCEPT-0376 [[CONSUMES]] — relationship_type
+- CHAT-CONCEPT-0215 [[Contextual Intelligence]] — relational
+- CHAT-CONCEPT-0197 [[Continual learning]] — cognitive_capability
+- MATH-043 [[Continuity Equation]] — mathematics
+- CHAT-CONCEPT-0350 [[Contract]] — entity_type
+- CHAT-CONCEPT-0428 [[Contract-first]] — headless_principle
+- CHAT-CONCEPT-0387 [[CONTRADICTS]] — relationship_type
+- MATH-074 [[Contrastive Learning Loss]] — mathematics
+- MATH-094 [[Convolution Equation]] — mathematics
+- CHAT-CONCEPT-0240 [[Cooperation]] — relational
+- CHAT-CONCEPT-0242 [[Coordination]] — relational
+- MATH-063 [[Cosine Similarity]] — mathematics
+- CHAT-CONCEPT-0155 [[Counterfactual reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0227 [[Credibility]] — relational
+- MATH-126 [[Cross-Correlation Function]] — mathematics, oscillation
+- MATH-054 [[Cross-Entropy Loss]] — mathematics
+- CHAT-CONCEPT-0509 [[CVXPY]] — technology
+- CHAT-CONCEPT-0353 [[Database]] — entity_type
+- MATH-141 [[De Morgan's Laws]] — mathematics
+- CHAT-CONCEPT-0520 [[DEAP]] — technology
+- CHAT-CONCEPT-0360 [[Decision]] — entity_type
+- CHAT-CONCEPT-0272 [[Decision Engine]] — system
+- CHAT-CONCEPT-0158 [[Deductive reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0515 [[DeepXDE]] — technology
+- CHAT-CONCEPT-0234 [[Delegation]] — relational
+- CHAT-CONCEPT-0446 [[Dendrite]] — biological
+- CHAT-CONCEPT-0343 [[Department]] — entity_type
+- CHAT-CONCEPT-0362 [[Dependency]] — entity_type
+- CHAT-CONCEPT-0429 [[Dependency Inversion]] — headless_principle
+- CHAT-CONCEPT-0193 [[Dependency resolution]] — cognitive_capability
+- CHAT-CONCEPT-0371 [[DEPENDS_ON]] — relationship_type
+- CHAT-CONCEPT-0383 [[DERIVED_FROM]] — relationship_type
+- MATH-111 [[Diffie–Hellman Key Exchange]] — mathematics
+- MATH-016 [[Dijkstra's Algorithm]] — mathematics
+- CHAT-CONCEPT-0538 [[DIPY]] — technology
+- CHAT-CONCEPT-0219 [[Discourse Analysis]] — relational
+- MATH-115 [[Discrete Fourier Transform]] — mathematics
+- CHAT-CONCEPT-0351 [[Document]] — entity_type
+- CHAT-CONCEPT-0455 [[Dopamine]] — biological
+- CHAT-CONCEPT-0318 [[Drift Diffusion]] — neural_model
+- MATH-032 [[Duffing Equation]] — mathematics
+- CHAT-CONCEPT-0433 [[Durable Execution]] — headless_principle
+- CHAT-CONCEPT-0327 [[Dynamic Causal Modeling]] — neural_model
+- MATH-022 [[Eigenvector Centrality]] — mathematics
+- MATH-107 [[Eikonal Equation]] — mathematics
+- MATH-005 [[Einstein Field Equations]] — mathematics
+- MATH-110 [[Elliptic Curve Equation]] — mathematics
+- CHAT-CONCEPT-0212 [[Emotional Intelligence]] — relational
+- CHAT-CONCEPT-0209 [[Empathy]] — relational
+- CHAT-CONCEPT-0380 [[ENABLES]] — relationship_type
+- CHAT-CONCEPT-0267 [[Episodic Memory]] — system
+- CHAT-CONCEPT-0199 [[Epistemic reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0400 [[EQ — Emotional Understanding]] — assessment
+- CHAT-CONCEPT-0332 [[Equation]] — entity_type
+- MATH-134 [[Euler Characteristic]] — mathematics
+- MATH-009 [[Euler Product Formula]] — mathematics
+- MATH-008 [[Euler's Identity]] — mathematics
+- CHAT-CONCEPT-0296 [[Evaluation Engine]] — system
+- CHAT-CONCEPT-0361 [[Event]] — entity_type
+- CHAT-CONCEPT-0287 [[Event Bus]] — system
+- CHAT-CONCEPT-0435 [[Event Sourcing]] — headless_principle
+- CHAT-CONCEPT-0425 [[Event-driven]] — headless_principle
+- CHAT-CONCEPT-0365 [[Evidence]] — entity_type
+- CHAT-CONCEPT-0298 [[Evolution Engine]] — system
+- CHAT-CONCEPT-0182 [[Evolutionary search]] — cognitive_capability
+- CHAT-CONCEPT-0409 [[Execution Intelligence]] — assessment
+- CHAT-CONCEPT-0420 [[Execution Navigation]] — navigation
+- CHAT-CONCEPT-0237 [[Expectations]] — relational
+- MATH-150 [[Expected Utility Theory]] — mathematics, neural_model
+- CHAT-CONCEPT-0366 [[Experiment]] — entity_type
+- CHAT-CONCEPT-0230 [[Expertise]] — relational
+- CHAT-CONCEPT-0374 [[EXPOSES]] — relationship_type
+- MATH-087 [[Extended Kalman Filter]] — mathematics
+- MATH-116 [[Fast Fourier Transform]] — mathematics
+- CHAT-CONCEPT-0195 [[Feedback control]] — cognitive_capability
+- CHAT-CONCEPT-0225 [[Feedback Loops]] — relational
+- CHAT-CONCEPT-0522 [[FEniCSx]] — technology
+- MATH-011 [[Fibonacci Recurrence]] — mathematics
+- CHAT-CONCEPT-0151 [[First principles]] — cognitive_capability
+- MATH-142 [[First-Order Logic]] — mathematics
+- CHAT-CONCEPT-0302 [[FitzHugh–Nagumo]] — neural_model
+- MATH-017 [[Floyd–Warshall Algorithm]] — mathematics
+- MATH-090 [[Fokker–Planck Equation]] — mathematics, neural_model
+- CHAT-CONCEPT-0178 [[Formal verification]] — cognitive_capability
+- MATH-113 [[Fourier Transform]] — mathematics, oscillation
+- MATH-049 [[Fractal Dimension]] — mathematics
+- CHAT-CONCEPT-0358 [[Framework]] — entity_type
+- MATH-070 [[Free Energy Principle]] — mathematics, neural_model
+- MATH-010 [[Fundamental Theorem of Arithmetic]] — mathematics
+- CHAT-CONCEPT-0460 [[GABA]] — biological
+- CHAT-CONCEPT-0168 [[Game-theoretic reasoning]] — cognitive_capability
+- MATH-135 [[Gauss–Bonnet Theorem]] — mathematics
+- MATH-104 [[Gauss's Divergence Theorem]] — mathematics
+- MATH-081 [[Gaussian Distribution]] — mathematics
+- MATH-095 [[Gaussian Process Regression]] — mathematics
+- CHAT-CONCEPT-0392 [[GENERATES]] — relationship_type
+- MATH-100 [[Geodesic Equation]] — mathematics
+- CHAT-CONCEPT-0459 [[Glutamate]] — biological
+- MATH-139 [[Gödel's Incompleteness Theorems]] — mathematics
+- MATH-012 [[Golden Ratio]] — mathematics
+- CHAT-CONCEPT-0307 [[Goldman–Hodgkin–Katz]] — neural_model
+- CHAT-CONCEPT-0414 [[Governance Intelligence]] — assessment
+- CHAT-CONCEPT-0377 [[GOVERNS]] — relationship_type
+- CHAT-CONCEPT-0440 [[Graceful Degradation]] — headless_principle
+- MATH-055 [[Gradient Descent]] — mathematics, neural_model
+- MATH-013 [[Graph Adjacency Matrix]] — mathematics
+- MATH-014 [[Graph Laplacian]] — mathematics, neural_model
+- CHAT-CONCEPT-0165 [[Graph reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0523 [[GUDHI]] — technology
+- MATH-106 [[Hamilton–Jacobi Equation]] — mathematics
+- MATH-040 [[Hamiltonian Mechanics]] — mathematics
+- MATH-129 [[Hamming Distance]] — mathematics
+- CHAT-CONCEPT-0463 [[Harmonic Oscillator]] — oscillation
+- CHAT-CONCEPT-0422 [[Headless]] — headless_principle
+- MATH-068 [[Hebbian Learning Rule]] — mathematics, neural_model
+- MATH-121 [[Helmholtz Equation]] — mathematics
+- CHAT-CONCEPT-0426 [[Hexagonal Architecture]] — headless_principle
+- MATH-089 [[Hidden Markov Model]] — mathematics
+- CHAT-CONCEPT-0192 [[Hierarchical planning]] — cognitive_capability
+- CHAT-CONCEPT-0442 [[High Cohesion]] — headless_principle
+- CHAT-CONCEPT-0468 [[Hilbert Transform]] — oscillation
+- MATH-144 [[Hoare Logic]] — mathematics
+- MATH-137 [[Hodge Decomposition]] — mathematics
+- CHAT-CONCEPT-0300 [[Hodgkin–Huxley]] — neural_model
+- CHAT-CONCEPT-0314 [[Homeostatic Plasticity]] — neural_model
+- MATH-069 [[Hopfield Network Energy Function]] — mathematics, neural_model
+- MATH-131 [[Huffman Coding]] — mathematics
+- CHAT-CONCEPT-0259 [[Human Agency]] — relational
+- CHAT-CONCEPT-0512 [[Hypothesis]] — technology
+- CHAT-CONCEPT-0175 [[Hypothesis generation]] — cognitive_capability
+- CHAT-CONCEPT-0176 [[Hypothesis testing]] — cognitive_capability
+- CHAT-CONCEPT-0432 [[Idempotency]] — headless_principle
+- CHAT-CONCEPT-0292 [[Identity Engine]] — system
+- CHAT-CONCEPT-0372 [[IMPLEMENTS]] — relationship_type
+- CHAT-CONCEPT-0255 [[Incentive Alignment]] — relational
+- CHAT-CONCEPT-0159 [[Inductive reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0355 [[Infrastructure]] — entity_type
+- CHAT-CONCEPT-0437 [[Infrastructure as Code]] — headless_principle
+- CHAT-CONCEPT-0397 [[INSTANCE_OF]] — relationship_type
+- CHAT-CONCEPT-0329 [[Integrated Information Theory]] — neural_model
+- CHAT-CONCEPT-0217 [[Intent Clarification]] — relational
+- CHAT-CONCEPT-0216 [[Intent Recognition]] — relational
+- CHAT-CONCEPT-0245 [[Interdependence]] — relational
+- CHAT-CONCEPT-0250 [[Interest-Based Negotiation]] — relational
+- CHAT-CONCEPT-0208 [[Interests]] — relational
+- CHAT-CONCEPT-0430 [[Interface Agnostic]] — headless_principle
+- CHAT-CONCEPT-0453 [[Interneuron]] — biological
+- MATH-114 [[Inverse Fourier Transform]] — mathematics
+- CHAT-CONCEPT-0399 [[IQ — Cognitive Reasoning]] — assessment
+- CHAT-CONCEPT-0369 [[IS_A]] — relationship_type
+- MATH-092 [[Itô's Lemma]] — mathematics
+- CHAT-CONCEPT-0303 [[Izhikevich]] — neural_model
+- CHAT-CONCEPT-0504 [[JAX]] — technology
+- MATH-048 [[Julia Set]] — mathematics
+- CHAT-CONCEPT-0526 [[JupyterLab]] — technology
+- MATH-086 [[Kalman Filter]] — mathematics, neural_model
+- MATH-147 [[Karush–Kuhn–Tucker Conditions]] — mathematics
+- MATH-019 [[Kirchhoff's Laws]] — mathematics
+- CHAT-CONCEPT-0189 [[Knowledge distillation]] — cognitive_capability
+- CHAT-CONCEPT-0265 [[Knowledge Graph]] — system
+- CHAT-CONCEPT-0188 [[Knowledge synthesis]] — cognitive_capability
+- CHAT-CONCEPT-0190 [[Knowledge transfer]] — cognitive_capability
+- MATH-050 [[Kolmogorov Complexity]] — mathematics
+- MATH-132 [[Kraft–McMillan Inequality]] — mathematics
+- MATH-053 [[Kullback–Leibler Divergence]] — mathematics, neural_model
+- MATH-033 [[Kuramoto Model]] — mathematics, neural_model, oscillation
+- MATH-146 [[Lagrange Multipliers]] — mathematics
+- MATH-041 [[Lagrangian Mechanics]] — mathematics
+- MATH-091 [[Langevin Equation]] — mathematics
+- MATH-102 [[Laplace Equation]] — mathematics
+- MATH-117 [[Laplace Transform]] — mathematics
+- MATH-080 [[Law of Total Probability]] — mathematics
+- CHAT-CONCEPT-0301 [[Leaky Integrate-and-Fire]] — neural_model
+- CHAT-CONCEPT-0499 [[Lean4]] — technology
+- CHAT-CONCEPT-0528 [[LeanDojo]] — technology
+- CHAT-CONCEPT-0398 [[LEARNED_FROM]] — relationship_type
+- CHAT-CONCEPT-0279 [[Learning Engine]] — system
+- CHAT-CONCEPT-0410 [[Learning Intelligence]] — assessment
+- MATH-038 [[Linear Quadratic Regulator]] — mathematics
+- MATH-044 [[Little's Law]] — mathematics
+- CHAT-CONCEPT-0393 [[LOCATED_IN]] — relationship_type
+- MATH-028 [[Logistic Growth Equation]] — mathematics
+- MATH-029 [[Logistic Map]] — mathematics
+- CHAT-CONCEPT-0441 [[Loose Coupling]] — headless_principle
+- MATH-002 [[Lorenz Attractor]] — mathematics
+- MATH-030 [[Lotka–Volterra Equations]] — mathematics
+- MATH-034 [[Lyapunov Exponents]] — mathematics, neural_model
+- MATH-035 [[Lyapunov Stability Theory]] — mathematics
+- CHAT-CONCEPT-0431 [[Machine-readable State]] — headless_principle
+- MATH-097 [[Mahalanobis Distance]] — mathematics
+- MATH-003 [[Mandelbrot Set]] — mathematics
+- CHAT-CONCEPT-0525 [[Manim]] — technology
+- MATH-066 [[Markov Decision Process]] — mathematics, neural_model
+- CHAT-CONCEPT-0270 [[Mathematical Engine]] — system
+- CHAT-CONCEPT-0403 [[Mathematical Intelligence]] — assessment
+- CHAT-CONCEPT-0166 [[Mathematical reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0368 [[Mathematical System]] — entity_type
+- CHAT-CONCEPT-0500 [[Mathlib]] — technology
+- MATH-023 [[Matrix Factorization]] — mathematics
+- MATH-085 [[Maximum A Posteriori Estimation]] — mathematics
+- MATH-018 [[Maximum Flow Minimum Cut Theorem]] — mathematics
+- MATH-084 [[Maximum Likelihood Estimation]] — mathematics
+- MATH-120 [[Maxwell's Equations]] — mathematics
+- CHAT-CONCEPT-0337 [[MCP]] — entity_type
+- CHAT-CONCEPT-0285 [[MCP Gateway]] — system
+- CHAT-CONCEPT-0424 [[MCP-first]] — headless_principle
+- CHAT-CONCEPT-0382 [[MEASURES]] — relationship_type
+- MATH-127 [[Mel Frequency Cepstral Coefficients]] — mathematics
+- CHAT-CONCEPT-0405 [[Memory Intelligence]] — assessment
+- MATH-112 [[Merkle Tree Hash Construction]] — mathematics
+- CHAT-CONCEPT-0518 [[Mesa]] — technology
+- CHAT-CONCEPT-0171 [[Metacognition]] — cognitive_capability
+- CHAT-CONCEPT-0411 [[Metacognitive Intelligence]] — assessment
+- CHAT-CONCEPT-0348 [[Metric]] — entity_type
+- CHAT-CONCEPT-0450 [[Microglia]] — biological
+- CHAT-CONCEPT-0506 [[MLX]] — technology
+- CHAT-CONCEPT-0536 [[MNE-Python]] — technology
+- CHAT-CONCEPT-0339 [[Model]] — entity_type
+- MATH-039 [[Model Predictive Control]] — mathematics
+- CHAT-CONCEPT-0262 [[Model Router]] — system
+- CHAT-CONCEPT-0315 [[Modern Hopfield]] — neural_model
+- MATH-108 [[Modular Arithmetic]] — mathematics
+- CHAT-CONCEPT-0325 [[Modularity]] — neural_model
+- MATH-067 [[Monte Carlo Tree Search]] — mathematics
+- CHAT-CONCEPT-0304 [[Morris–Lecar]] — neural_model
+- CHAT-CONCEPT-0170 [[Multi-objective optimization]] — cognitive_capability
+- CHAT-CONCEPT-0254 [[Mutual Gains]] — relational
+- MATH-052 [[Mutual Information]] — mathematics, neural_model
+- CHAT-CONCEPT-0461 [[Myelin]] — biological
+- MATH-149 [[Nash Equilibrium]] — mathematics
+- MATH-042 [[Navier–Stokes Equations]] — mathematics
+- CHAT-CONCEPT-0531 [[Nengo]] — technology
+- CHAT-CONCEPT-0306 [[Nernst Equation]] — neural_model
+- CHAT-CONCEPT-0530 [[NEST]] — technology
+- CHAT-CONCEPT-0507 [[NetworkX]] — technology
+- CHAT-CONCEPT-0309 [[Neural Field]] — neural_model
+- CHAT-CONCEPT-0263 [[Neural Topology]] — system
+- CHAT-CONCEPT-0516 [[NeuralOperator]] — technology
+- CHAT-CONCEPT-0541 [[Neuromatch Academy]] — technology
+- CHAT-CONCEPT-0445 [[Neuron]] — biological, technology
+- CHAT-CONCEPT-0539 [[Nilearn]] — technology
+- MATH-133 [[Noether's Theorem]] — mathematics
+- CHAT-CONCEPT-0221 [[Nonviolent Communication]] — relational
+- CHAT-CONCEPT-0457 [[Norepinephrine]] — biological
+- CHAT-CONCEPT-0533 [[Norse]] — technology
+- CHAT-CONCEPT-0503 [[NumPy]] — technology
+- MATH-122 [[Nyquist–Shannon Sampling Theorem]] — mathematics
+- CHAT-CONCEPT-0347 [[Objective]] — entity_type
+- CHAT-CONCEPT-0239 [[Obligations]] — relational
+- CHAT-CONCEPT-0436 [[Observability]] — headless_principle
+- CHAT-CONCEPT-0295 [[Observability Engine]] — system
+- CHAT-CONCEPT-0310 [[Oja Rule]] — neural_model
+- CHAT-CONCEPT-0451 [[Oligodendrocyte]] — biological
+- CHAT-CONCEPT-0417 [[Ontological Navigation]] — navigation
+- CHAT-CONCEPT-0527 [[OpenEvolve]] — technology
+- CHAT-CONCEPT-0322 [[Optimal Feedback Control]] — neural_model
+- CHAT-CONCEPT-0276 [[Optimization Engine]] — system
+- CHAT-CONCEPT-0391 [[OPTIMIZES]] — relationship_type
+- CHAT-CONCEPT-0519 [[Optuna]] — technology
+- CHAT-CONCEPT-0508 [[OR-Tools]] — technology
+- CHAT-CONCEPT-0258 [[Organizational Behavior]] — relational
+- CHAT-CONCEPT-0394 [[OWNED_BY]] — relationship_type
+- MATH-015 [[PageRank Equation]] — mathematics
+- CHAT-CONCEPT-0356 [[Paper]] — entity_type
+- CHAT-CONCEPT-0223 [[Paraphrasing]] — relational
+- MATH-148 [[Pareto Optimality]] — mathematics
+- CHAT-CONCEPT-0370 [[PART_OF]] — relationship_type
+- MATH-088 [[Particle Filter]] — mathematics
+- CHAT-CONCEPT-0187 [[Pattern recognition]] — cognitive_capability
+- MATH-096 [[Pearson Correlation]] — mathematics
+- CHAT-CONCEPT-0280 [[Perception Engine]] — system
+- CHAT-CONCEPT-0210 [[Perspective Taking]] — relational
+- CHAT-CONCEPT-0465 [[Phase Synchronization]] — oscillation
+- CHAT-CONCEPT-0466 [[Phase-Amplitude Coupling]] — oscillation
+- CHAT-CONCEPT-0415 [[Physical Navigation]] — navigation
+- MATH-036 [[PID Control Equation]] — mathematics
+- CHAT-CONCEPT-0273 [[Planning Engine]] — system
+- MATH-082 [[Poisson Distribution]] — mathematics
+- MATH-103 [[Poisson Equation]] — mathematics
+- CHAT-CONCEPT-0349 [[Policy]] — entity_type
+- CHAT-CONCEPT-0438 [[Policy as Code]] — headless_principle
+- CHAT-CONCEPT-0293 [[Policy Engine]] — system
+- MATH-075 [[Policy Gradient Theorem]] — mathematics
+- CHAT-CONCEPT-0320 [[POMDP]] — neural_model
+- MATH-047 [[Pontryagin's Maximum Principle]] — mathematics
+- CHAT-CONCEPT-0207 [[Positions]] — relational
+- CHAT-CONCEPT-0464 [[Power Spectral Density]] — oscillation
+- CHAT-CONCEPT-0218 [[Pragmatics]] — relational
+- CHAT-CONCEPT-0274 [[Prediction Engine]] — system
+- CHAT-CONCEPT-0317 [[Predictive Coding]] — neural_model
+- MATH-073 [[Principal Component Analysis]] — mathematics
+- CHAT-CONCEPT-0331 [[Principle]] — entity_type
+- CHAT-CONCEPT-0251 [[Principled Negotiation]] — relational
+- CHAT-CONCEPT-0156 [[Probabilistic reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0268 [[Procedural Memory]] — system
+- CHAT-CONCEPT-0345 [[Process]] — entity_type
+- CHAT-CONCEPT-0375 [[PRODUCES]] — relationship_type
+- CHAT-CONCEPT-0256 [[Psychological Safety]] — relational
+- CHAT-CONCEPT-0454 [[Purkinje Cell]] — biological
+- CHAT-CONCEPT-0513 [[PyMC]] — technology
+- CHAT-CONCEPT-0540 [[pymdp]] — technology
+- CHAT-CONCEPT-0452 [[Pyramidal Neuron]] — biological
+- CHAT-CONCEPT-0514 [[PySR]] — technology
+- CHAT-CONCEPT-0505 [[PyTorch]] — technology
+- CHAT-CONCEPT-0524 [[PyWavelets]] — technology
+- MATH-065 [[Q-Learning Equation]] — mathematics, neural_model
+- MATH-045 [[Queuing Theory]] — mathematics
+- CHAT-CONCEPT-0521 [[QuTiP]] — technology
+- CHAT-CONCEPT-0319 [[Race Model]] — neural_model
+- MATH-077 [[Rate–Distortion Theory]] — mathematics, neural_model
+- CHAT-CONCEPT-0328 [[Reaction–Diffusion]] — neural_model
+- CHAT-CONCEPT-0271 [[Reasoning Engine]] — system
+- CHAT-CONCEPT-0243 [[Reciprocity]] — relational
+- CHAT-CONCEPT-0297 [[Recovery Engine]] — system
+- CHAT-CONCEPT-0153 [[Recursive reasoning]] — cognitive_capability
+- MATH-130 [[Reed–Solomon Error Correction]] — mathematics
+- CHAT-CONCEPT-0384 [[REFERENCES]] — relationship_type
+- CHAT-CONCEPT-0222 [[Reflective Listening]] — relational
+- CHAT-CONCEPT-0352 [[Registry]] — entity_type
+- CHAT-CONCEPT-0214 [[Relational Intelligence]] — relational, assessment
+- CHAT-CONCEPT-0228 [[Reliability]] — relational
+- MATH-061 [[ReLU Function]] — mathematics
+- CHAT-CONCEPT-0340 [[Repository]] — entity_type
+- CHAT-CONCEPT-0229 [[Reputation]] — relational
+- CHAT-CONCEPT-0388 [[REQUIRES]] — relationship_type
+- CHAT-CONCEPT-0313 [[Rescorla–Wagner]] — neural_model
+- CHAT-CONCEPT-0278 [[Research Engine]] — system
+- CHAT-CONCEPT-0407 [[Research Intelligence]] — assessment
+- CHAT-CONCEPT-0413 [[Resource Intelligence]] — assessment
+- CHAT-CONCEPT-0290 [[Resource Manager]] — system
+- CHAT-CONCEPT-0194 [[Resource optimization]] — cognitive_capability
+- CHAT-CONCEPT-0232 [[Responsibility]] — relational
+- MATH-101 [[Ricci Flow]] — mathematics
+- MATH-099 [[Ricci Tensor]] — mathematics
+- MATH-098 [[Riemann Curvature Tensor]] — mathematics
+- MATH-001 [[Riemann Zeta Function]] — mathematics
+- CHAT-CONCEPT-0363 [[Risk]] — entity_type
+- CHAT-CONCEPT-0185 [[Risk analysis]] — cognitive_capability
+- CHAT-CONCEPT-0206 [[Role]] — relational, entity_type
+- MATH-109 [[RSA Mathematical Formulation]] — mathematics
+- MATH-004 [[Schrödinger Equation]] — mathematics
+- CHAT-CONCEPT-0177 [[Scientific experimentation]] — cognitive_capability
+- CHAT-CONCEPT-0502 [[SciPy]] — technology
+- CHAT-CONCEPT-0154 [[Second-order thinking]] — cognitive_capability
+- CHAT-CONCEPT-0342 [[Sector]] — entity_type
+- CHAT-CONCEPT-0291 [[Security Engine]] — system
+- CHAT-CONCEPT-0172 [[Self-correction]] — cognitive_capability
+- CHAT-CONCEPT-0404 [[Semantic Intelligence]] — assessment
+- CHAT-CONCEPT-0266 [[Semantic Memory]] — system
+- CHAT-CONCEPT-0416 [[Semantic Navigation]] — navigation
+- CHAT-CONCEPT-0191 [[Semantic retrieval]] — cognitive_capability
+- CHAT-CONCEPT-0220 [[Semantic Understanding]] — relational
+- CHAT-CONCEPT-0184 [[Sensitivity analysis]] — cognitive_capability
+- CHAT-CONCEPT-0456 [[Serotonin]] — biological
+- CHAT-CONCEPT-0354 [[Service]] — entity_type
+- MATH-051 [[Shannon Entropy]] — mathematics, neural_model
+- MATH-123 [[Shannon–Hartley Theorem]] — mathematics
+- CHAT-CONCEPT-0247 [[Shared Purpose]] — relational
+- MATH-060 [[Sigmoid Function]] — mathematics
+- MATH-124 [[Signal-to-Noise Ratio]] — mathematics
+- CHAT-CONCEPT-0396 [[SIMILAR_TO]] — relationship_type
+- CHAT-CONCEPT-0517 [[SimPy]] — technology
+- CHAT-CONCEPT-0183 [[Simulation]] — cognitive_capability
+- CHAT-CONCEPT-0275 [[Simulation Engine]] — system
+- CHAT-CONCEPT-0444 [[Single Source of Truth]] — headless_principle
+- MATH-024 [[Singular Value Decomposition]] — mathematics
+- CHAT-CONCEPT-0336 [[Skill]] — entity_type
+- CHAT-CONCEPT-0286 [[Skill Engine]] — system
+- CHAT-CONCEPT-0324 [[Small-world Network]] — neural_model
+- CHAT-CONCEPT-0532 [[snnTorch]] — technology
+- CHAT-CONCEPT-0213 [[Social Intelligence]] — relational
+- CHAT-CONCEPT-0257 [[Social Network Analysis]] — relational
+- CHAT-CONCEPT-0321 [[Softmax Choice]] — neural_model
+- MATH-059 [[Softmax Function]] — mathematics
+- CHAT-CONCEPT-0316 [[Sparse Coding]] — neural_model
+- CHAT-CONCEPT-0163 [[Spatial reasoning]] — cognitive_capability
+- MATH-020 [[Spectral Graph Theory]] — mathematics
+- CHAT-CONCEPT-0282 [[Speech Recognition]] — system
+- CHAT-CONCEPT-0283 [[Speech Synthesis]] — system
+- CHAT-CONCEPT-0534 [[SpikingJelly]] — technology
+- CHAT-CONCEPT-0248 [[Stakeholder Alignment]] — relational
+- MATH-037 [[State-Space Equations]] — mathematics
+- CHAT-CONCEPT-0434 [[Stateless Interfaces]] — headless_principle
+- CHAT-CONCEPT-0205 [[Status]] — relational
+- CHAT-CONCEPT-0312 [[STDP]] — neural_model
+- MATH-056 [[Stochastic Gradient Descent]] — mathematics
+- MATH-105 [[Stokes' Theorem]] — mathematics
+- CHAT-CONCEPT-0408 [[Strategic Intelligence]] — assessment
+- CHAT-CONCEPT-0167 [[Strategic reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0386 [[SUPERSEDES]] — relationship_type
+- CHAT-CONCEPT-0389 [[SUPPORTS]] — relationship_type
+- CHAT-CONCEPT-0246 [[Symbiosis]] — relational
+- CHAT-CONCEPT-0162 [[Symbolic reasoning]] — cognitive_capability
+- CHAT-CONCEPT-0181 [[Symbolic regression]] — cognitive_capability
+- CHAT-CONCEPT-0501 [[SymPy]] — technology
+- CHAT-CONCEPT-0448 [[Synapse]] — biological
+- CHAT-CONCEPT-0406 [[Systems Intelligence]] — assessment
+- CHAT-CONCEPT-0152 [[Systems thinking]] — cognitive_capability
+- CHAT-CONCEPT-0346 [[Task]] — entity_type
+- CHAT-CONCEPT-0289 [[Task Scheduler]] — system
+- MATH-076 [[Temporal Difference Learning]] — mathematics, neural_model
+- MATH-143 [[Temporal Logic]] — mathematics
+- CHAT-CONCEPT-0419 [[Temporal Navigation]] — navigation
+- CHAT-CONCEPT-0164 [[Temporal reasoning]] — cognitive_capability
+- MATH-025 [[Tensor Decomposition]] — mathematics
+- CHAT-CONCEPT-0535 [[The Virtual Brain]] — technology
+- CHAT-CONCEPT-0333 [[Theorem]] — entity_type
+- CHAT-CONCEPT-0211 [[Theory of Mind]] — relational
+- CHAT-CONCEPT-0511 [[TLA+]] — technology
+- CHAT-CONCEPT-0338 [[Tool]] — entity_type
+- MATH-026 [[Topological Sorting]] — mathematics
+- CHAT-CONCEPT-0326 [[Transfer Entropy]] — neural_model
+- MATH-062 [[Transformer Attention Equation]] — mathematics
+- CHAT-CONCEPT-0226 [[Trust]] — relational
+- CHAT-CONCEPT-0173 [[Uncertainty quantification]] — cognitive_capability
+- MATH-072 [[Universal Approximation Theorem]] — mathematics
+- CHAT-CONCEPT-0373 [[USES]] — relationship_type
+- CHAT-CONCEPT-0381 [[VALIDATES]] — relationship_type
+- MATH-031 [[Van der Pol Oscillator]] — mathematics
+- MATH-071 [[Variational Inference]] — mathematics
+- CHAT-CONCEPT-0341 [[Venture]] — entity_type
+- CHAT-CONCEPT-0277 [[Verification Engine]] — system
+- CHAT-CONCEPT-0412 [[Verification Intelligence]] — assessment
+- CHAT-CONCEPT-0281 [[Vision Engine]] — system
+- MATH-006 [[Wave Equation]] — mathematics
+- MATH-119 [[Wavelet Transform]] — mathematics, oscillation
+- MATH-093 [[Wiener Process]] — mathematics
+- CHAT-CONCEPT-0308 [[Wilson–Cowan]] — neural_model
+- CHAT-CONCEPT-0344 [[Workflow]] — entity_type
+- CHAT-CONCEPT-0288 [[Workflow Engine]] — system
+- CHAT-CONCEPT-0269 [[Working Memory]] — system
+- CHAT-CONCEPT-0264 [[World Model]] — system
+- MATH-138 [[Yau's Theorem]] — mathematics
+- MATH-118 [[Z-Transform]] — mathematics
+- CHAT-CONCEPT-0510 [[Z3]] — technology
+- CHAT-CONCEPT-0253 [[ZOPA]] — relational

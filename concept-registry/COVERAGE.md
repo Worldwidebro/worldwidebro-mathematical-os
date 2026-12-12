@@ -1,0 +1,3 @@
+# Coverage
+
+Recovered 572 occurrences, 541 normalized labels. Prior 1,093 estimate is not an authoritative denominator. No invented benchmark cases or anatomy labels used to fill missing source lists. Remaining work: recover full transcript and benchmark package, resolve aliases and homonyms, assign definitions and evidence, reconcile Company Brain IDs, add typed edges, implement and independently test capabilities.
