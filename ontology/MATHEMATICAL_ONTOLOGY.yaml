@@ -1,0 +1,4 @@
+schema_version: 1
+entity_types: [equation, theorem, algorithm, function, transform, model, geometric_structure, variable, assumption, implementation, experiment, evidence, capability]
+relationship_types: [IS_A, DEPENDS_ON, IMPLEMENTS, APPLIES_TO, VALIDATES, DERIVED_FROM, REFERENCES, SYMBOLICALLY_MAPS_TO]
+identity_policy: reconcile with Company Brain before canonical promotion
