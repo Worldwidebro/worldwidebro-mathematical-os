@@ -1,0 +1,1006 @@
+{
+  "version": 1,
+  "identity_policy": "QCA IDs identify catalog memberships; reuse canonical mathematical IDs; unmatched names require semantic reconciliation",
+  "entries": [
+    {
+      "id": "QCA-001",
+      "name": "Schrödinger Equation",
+      "wiki_link": "[[Schrödinger Equation]]",
+      "domain": "quantum",
+      "canonical_math_id": "MATH-004",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-002",
+      "name": "Dirac Equation",
+      "wiki_link": "[[Dirac Equation]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-003",
+      "name": "Born Rule",
+      "wiki_link": "[[Born Rule]]",
+      "domain": "quantum",
+      "canonical_math_id": "MATH-078",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-004",
+      "name": "Heisenberg Uncertainty Principle",
+      "wiki_link": "[[Heisenberg Uncertainty Principle]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-005",
+      "name": "Von Neumann Equation",
+      "wiki_link": "[[Von Neumann Equation]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-006",
+      "name": "Lindblad Master Equation",
+      "wiki_link": "[[Lindblad Master Equation]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-007",
+      "name": "Hamiltonian Equation",
+      "wiki_link": "[[Hamiltonian Equation]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-008",
+      "name": "Pauli Matrices",
+      "wiki_link": "[[Pauli Matrices]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-009",
+      "name": "Quantum Tensor Product",
+      "wiki_link": "[[Quantum Tensor Product]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-010",
+      "name": "Bell Inequalities",
+      "wiki_link": "[[Bell Inequalities]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-011",
+      "name": "Quantum Fidelity",
+      "wiki_link": "[[Quantum Fidelity]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-012",
+      "name": "Quantum Relative Entropy",
+      "wiki_link": "[[Quantum Relative Entropy]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-013",
+      "name": "Von Neumann Entropy",
+      "wiki_link": "[[Von Neumann Entropy]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-014",
+      "name": "Feynman Path Integral",
+      "wiki_link": "[[Feynman Path Integral]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-015",
+      "name": "Quantum Fisher Information",
+      "wiki_link": "[[Quantum Fisher Information]]",
+      "domain": "quantum",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-016",
+      "name": "Quantum Fourier Transform",
+      "wiki_link": "[[Quantum Fourier Transform]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-017",
+      "name": "Grover Amplitude Amplification",
+      "wiki_link": "[[Grover Amplitude Amplification]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-018",
+      "name": "Shor Period Finding",
+      "wiki_link": "[[Shor Period Finding]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-019",
+      "name": "Quantum Phase Estimation",
+      "wiki_link": "[[Quantum Phase Estimation]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-020",
+      "name": "Variational Quantum Eigensolver",
+      "wiki_link": "[[Variational Quantum Eigensolver]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-021",
+      "name": "Quantum Approximate Optimization Algorithm",
+      "wiki_link": "[[Quantum Approximate Optimization Algorithm]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-022",
+      "name": "Parameter Shift Rule",
+      "wiki_link": "[[Parameter Shift Rule]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-023",
+      "name": "Quantum Kernel Function",
+      "wiki_link": "[[Quantum Kernel Function]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-024",
+      "name": "Quantum Neural Networks",
+      "wiki_link": "[[Quantum Neural Networks]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-025",
+      "name": "Quantum Annealing Hamiltonian",
+      "wiki_link": "[[Quantum Annealing Hamiltonian]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-026",
+      "name": "Ising Model",
+      "wiki_link": "[[Ising Model]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-027",
+      "name": "QUBO Formulation",
+      "wiki_link": "[[QUBO Formulation]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-028",
+      "name": "Quantum Error Correction",
+      "wiki_link": "[[Quantum Error Correction]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-029",
+      "name": "Quantum Natural Gradient",
+      "wiki_link": "[[Quantum Natural Gradient]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-030",
+      "name": "Quantum Optimal Control",
+      "wiki_link": "[[Quantum Optimal Control]]",
+      "domain": "quantum_computing",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "research"
+    },
+    {
+      "id": "QCA-031",
+      "name": "PID Control Equation",
+      "wiki_link": "[[PID Control Equation]]",
+      "domain": "cybernetics",
+      "canonical_math_id": "MATH-036",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-032",
+      "name": "State-Space Equations",
+      "wiki_link": "[[State-Space Equations]]",
+      "domain": "cybernetics",
+      "canonical_math_id": "MATH-037",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-033",
+      "name": "Kalman Filter",
+      "wiki_link": "[[Kalman Filter]]",
+      "domain": "cybernetics",
+      "canonical_math_id": "MATH-086",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-034",
+      "name": "Extended Kalman Filter",
+      "wiki_link": "[[Extended Kalman Filter]]",
+      "domain": "cybernetics",
+      "canonical_math_id": "MATH-087",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-035",
+      "name": "Lyapunov Stability Theory",
+      "wiki_link": "[[Lyapunov Stability Theory]]",
+      "domain": "cybernetics",
+      "canonical_math_id": "MATH-035",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-036",
+      "name": "Linear Quadratic Regulator",
+      "wiki_link": "[[Linear Quadratic Regulator]]",
+      "domain": "cybernetics",
+      "canonical_math_id": "MATH-038",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-037",
+      "name": "Model Predictive Control",
+      "wiki_link": "[[Model Predictive Control]]",
+      "domain": "cybernetics",
+      "canonical_math_id": "MATH-039",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-038",
+      "name": "Transfer Function",
+      "wiki_link": "[[Transfer Function]]",
+      "domain": "cybernetics",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-039",
+      "name": "Riccati Equation",
+      "wiki_link": "[[Riccati Equation]]",
+      "domain": "cybernetics",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-040",
+      "name": "Pontryagin Maximum Principle",
+      "wiki_link": "[[Pontryagin Maximum Principle]]",
+      "domain": "cybernetics",
+      "canonical_math_id": "MATH-047",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-041",
+      "name": "Hamilton–Jacobi–Bellman Equation",
+      "wiki_link": "[[Hamilton–Jacobi–Bellman Equation]]",
+      "domain": "cybernetics",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-042",
+      "name": "Ashby's Law of Requisite Variety",
+      "wiki_link": "[[Ashby's Law of Requisite Variety]]",
+      "domain": "cybernetics",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-043",
+      "name": "Adaptive Control Laws",
+      "wiki_link": "[[Adaptive Control Laws]]",
+      "domain": "cybernetics",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-044",
+      "name": "Robust Control",
+      "wiki_link": "[[Robust Control]]",
+      "domain": "cybernetics",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-045",
+      "name": "Small Gain Theorem",
+      "wiki_link": "[[Small Gain Theorem]]",
+      "domain": "cybernetics",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-046",
+      "name": "Transformer Attention Equation",
+      "wiki_link": "[[Transformer Attention Equation]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-062",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-047",
+      "name": "Softmax Function",
+      "wiki_link": "[[Softmax Function]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-059",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-048",
+      "name": "Cross-Entropy Loss",
+      "wiki_link": "[[Cross-Entropy Loss]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-054",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-049",
+      "name": "Gradient Descent",
+      "wiki_link": "[[Gradient Descent]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-055",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-050",
+      "name": "Backpropagation",
+      "wiki_link": "[[Backpropagation]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-058",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-051",
+      "name": "Adam Optimizer",
+      "wiki_link": "[[Adam Optimizer]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-057",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-052",
+      "name": "Bellman Equation",
+      "wiki_link": "[[Bellman Equation]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-064",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-053",
+      "name": "Q-Learning Equation",
+      "wiki_link": "[[Q-Learning Equation]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-065",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-054",
+      "name": "Policy Gradient Theorem",
+      "wiki_link": "[[Policy Gradient Theorem]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-075",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-055",
+      "name": "Markov Decision Process",
+      "wiki_link": "[[Markov Decision Process]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-066",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-056",
+      "name": "Partially Observable Markov Decision Process",
+      "wiki_link": "[[Partially Observable Markov Decision Process]]",
+      "domain": "ai",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-057",
+      "name": "Variational Autoencoder Objective",
+      "wiki_link": "[[Variational Autoencoder Objective]]",
+      "domain": "ai",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-058",
+      "name": "Contrastive Learning Loss",
+      "wiki_link": "[[Contrastive Learning Loss]]",
+      "domain": "ai",
+      "canonical_math_id": "MATH-074",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-059",
+      "name": "Diffusion Model Equations",
+      "wiki_link": "[[Diffusion Model Equations]]",
+      "domain": "ai",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-060",
+      "name": "Mixture of Experts Routing",
+      "wiki_link": "[[Mixture of Experts Routing]]",
+      "domain": "ai",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-061",
+      "name": "Shannon Entropy",
+      "wiki_link": "[[Shannon Entropy]]",
+      "domain": "information",
+      "canonical_math_id": "MATH-051",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-062",
+      "name": "Mutual Information",
+      "wiki_link": "[[Mutual Information]]",
+      "domain": "information",
+      "canonical_math_id": "MATH-052",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-063",
+      "name": "Kullback–Leibler Divergence",
+      "wiki_link": "[[Kullback–Leibler Divergence]]",
+      "domain": "information",
+      "canonical_math_id": "MATH-053",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-064",
+      "name": "Jensen–Shannon Divergence",
+      "wiki_link": "[[Jensen–Shannon Divergence]]",
+      "domain": "information",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-065",
+      "name": "Bayes' Theorem",
+      "wiki_link": "[[Bayes' Theorem]]",
+      "domain": "information",
+      "canonical_math_id": "MATH-079",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-066",
+      "name": "Cosine Similarity",
+      "wiki_link": "[[Cosine Similarity]]",
+      "domain": "information",
+      "canonical_math_id": "MATH-063",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-067",
+      "name": "Information Bottleneck",
+      "wiki_link": "[[Information Bottleneck]]",
+      "domain": "information",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-068",
+      "name": "Rate–Distortion Theory",
+      "wiki_link": "[[Rate–Distortion Theory]]",
+      "domain": "information",
+      "canonical_math_id": "MATH-077",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-069",
+      "name": "Minimum Description Length",
+      "wiki_link": "[[Minimum Description Length]]",
+      "domain": "information",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-070",
+      "name": "Transfer Entropy",
+      "wiki_link": "[[Transfer Entropy]]",
+      "domain": "information",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-071",
+      "name": "Hodgkin–Huxley Equations",
+      "wiki_link": "[[Hodgkin–Huxley Equations]]",
+      "domain": "neuroscience",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-072",
+      "name": "Leaky Integrate-and-Fire Model",
+      "wiki_link": "[[Leaky Integrate-and-Fire Model]]",
+      "domain": "neuroscience",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-073",
+      "name": "FitzHugh–Nagumo Model",
+      "wiki_link": "[[FitzHugh–Nagumo Model]]",
+      "domain": "neuroscience",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-074",
+      "name": "Wilson–Cowan Equations",
+      "wiki_link": "[[Wilson–Cowan Equations]]",
+      "domain": "neuroscience",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-075",
+      "name": "Hebbian Learning Rule",
+      "wiki_link": "[[Hebbian Learning Rule]]",
+      "domain": "neuroscience",
+      "canonical_math_id": "MATH-068",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-076",
+      "name": "Spike-Timing-Dependent Plasticity",
+      "wiki_link": "[[Spike-Timing-Dependent Plasticity]]",
+      "domain": "neuroscience",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-077",
+      "name": "Hopfield Energy Function",
+      "wiki_link": "[[Hopfield Energy Function]]",
+      "domain": "neuroscience",
+      "canonical_math_id": "MATH-069",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-078",
+      "name": "Free Energy Principle",
+      "wiki_link": "[[Free Energy Principle]]",
+      "domain": "neuroscience",
+      "canonical_math_id": "MATH-070",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-079",
+      "name": "Predictive Coding",
+      "wiki_link": "[[Predictive Coding]]",
+      "domain": "neuroscience",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-080",
+      "name": "Active Inference",
+      "wiki_link": "[[Active Inference]]",
+      "domain": "neuroscience",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-081",
+      "name": "Lorenz Attractor",
+      "wiki_link": "[[Lorenz Attractor]]",
+      "domain": "complexity",
+      "canonical_math_id": "MATH-002",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-082",
+      "name": "Mandelbrot Set",
+      "wiki_link": "[[Mandelbrot Set]]",
+      "domain": "complexity",
+      "canonical_math_id": "MATH-003",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-083",
+      "name": "Kuramoto Model",
+      "wiki_link": "[[Kuramoto Model]]",
+      "domain": "complexity",
+      "canonical_math_id": "MATH-033",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-084",
+      "name": "Lotka–Volterra Equations",
+      "wiki_link": "[[Lotka–Volterra Equations]]",
+      "domain": "complexity",
+      "canonical_math_id": "MATH-030",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-085",
+      "name": "Reaction–Diffusion Equations",
+      "wiki_link": "[[Reaction–Diffusion Equations]]",
+      "domain": "complexity",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-086",
+      "name": "Graph Laplacian",
+      "wiki_link": "[[Graph Laplacian]]",
+      "domain": "complexity",
+      "canonical_math_id": "MATH-014",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-087",
+      "name": "PageRank Equation",
+      "wiki_link": "[[PageRank Equation]]",
+      "domain": "complexity",
+      "canonical_math_id": "MATH-015",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-088",
+      "name": "Replicator Dynamics",
+      "wiki_link": "[[Replicator Dynamics]]",
+      "domain": "complexity",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-089",
+      "name": "Nash Equilibrium",
+      "wiki_link": "[[Nash Equilibrium]]",
+      "domain": "complexity",
+      "canonical_math_id": "MATH-149",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-090",
+      "name": "Coupled Differential Equations",
+      "wiki_link": "[[Coupled Differential Equations]]",
+      "domain": "complexity",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-091",
+      "name": "Lagrange Multipliers",
+      "wiki_link": "[[Lagrange Multipliers]]",
+      "domain": "verification",
+      "canonical_math_id": "MATH-146",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-092",
+      "name": "Karush–Kuhn–Tucker Conditions",
+      "wiki_link": "[[Karush–Kuhn–Tucker Conditions]]",
+      "domain": "verification",
+      "canonical_math_id": "MATH-147",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-093",
+      "name": "Linear Programming",
+      "wiki_link": "[[Linear Programming]]",
+      "domain": "verification",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-094",
+      "name": "Mixed Integer Programming",
+      "wiki_link": "[[Mixed Integer Programming]]",
+      "domain": "verification",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-095",
+      "name": "Pareto Optimality",
+      "wiki_link": "[[Pareto Optimality]]",
+      "domain": "verification",
+      "canonical_math_id": "MATH-148",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-096",
+      "name": "Constraint Satisfaction",
+      "wiki_link": "[[Constraint Satisfaction]]",
+      "domain": "verification",
+      "canonical_math_id": "MATH-145",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-097",
+      "name": "Hoare Logic",
+      "wiki_link": "[[Hoare Logic]]",
+      "domain": "verification",
+      "canonical_math_id": "MATH-144",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-098",
+      "name": "Temporal Logic",
+      "wiki_link": "[[Temporal Logic]]",
+      "domain": "verification",
+      "canonical_math_id": "MATH-143",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-099",
+      "name": "Expected Utility Theory",
+      "wiki_link": "[[Expected Utility Theory]]",
+      "domain": "verification",
+      "canonical_math_id": "MATH-150",
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    },
+    {
+      "id": "QCA-100",
+      "name": "Shapley Value",
+      "wiki_link": "[[Shapley Value]]",
+      "domain": "verification",
+      "canonical_math_id": null,
+      "status": "catalogued_unverified",
+      "source": "conversation-2026-12-11",
+      "priority": "evaluate_for_classical_use"
+    }
+  ]
+}
