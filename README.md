@@ -35,3 +35,12 @@ This repository is a proposed provider in the Worldwidebro ecosystem. Confirm th
 - **Evidence:** Record source, revision, operating status and validated results in [[companybrain]]. Use [[SSOT]] for canonical authority and [[IzaOs]] for approved execution.
 
 [Repository service candidates](https://github.com/Worldwidebro/SSOT/blob/main/registries/repository-service-candidates.json) · [Identity](https://github.com/Worldwidebro/IDCrosslink) · [Connections](https://github.com/Worldwidebro/connections) · [Maps](https://github.com/Worldwidebro/maps) · [CompanyBrain](https://github.com/Worldwidebro/companybrain)
+
+
+## Portfolio handoffs
+
+GitHub repository ID `1314362832`.
+
+**Routing on hold.** Confirm whether the current scope matches `worldwidebro-mathematical-os` before assigning work. Record an owner, a sample request and the expected result before connecting a consumer.
+
+**Naming review.** Defer consideration of `wwb-mathematical-os`. Preserve the current name until links, deployments and consumers are checked.
